@@ -1,33 +1,45 @@
 <div align="center">
 
-<img src="https://avatars.githubusercontent.com/u/299442423?v=4" width="110" alt="avatar" />
+<h1>xiaozou</h1>
 
-# xiaozou
+<a href="https://github.com/xiaozouwyx">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2600&pause=900&color=2F81F7&center=true&vCenter=true&width=620&lines=agent+tooling+that+fits+in+your+terminal;small+harnesses+%C2%B7+fast+loops+%C2%B7+real+workflows;pi+%C2%B7+DeepSeek+Harness+%C2%B7+desktop+tools" alt="typing" />
+</a>
 
-**把 AI agent 做得更小、更快、更贴近真实工作流**
+<br />
 
-`terminal` · `agent runtime` · `plugins` · `small tools`
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white&style=for-the-badge)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white&style=for-the-badge)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black&style=for-the-badge)
+![Rust](https://img.shields.io/badge/Rust-000000?logo=rust&logoColor=white&style=for-the-badge)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?logo=powershell&logoColor=white&style=for-the-badge)
 
 </div>
 
----
+<br />
 
-## 🧩 pi 生态
+<div align="center">
+  <img src="https://img.shields.io/badge/🧩%20pi%20%E7%94%9F%E6%80%81-0B1F33?style=for-the-badge&labelColor=2F81F7" alt="pi" />
+</div>
 
 | | 项目 | 说明 |
-| --- | --- | --- |
+| :-: | --- | --- |
 | 🗂 | [**pi-workspaces**](https://github.com/xiaozouwyx/pi-workspaces) | 浏览工作区、搜索会话、在自己的终端里恢复 pi 会话的轻量启动器（Windows & Linux） |
 | 🪶 | [**pi-minimal**](https://github.com/xiaozouwyx/pi-minimal) | 极简 pi 配置：原生 bash + 24 行 img 助手，约 380 token 的系统提示词 |
 
-## 🖥 桌面与日常工具
+<div align="center">
+  <img src="https://img.shields.io/badge/🖥%20%E6%A1%8C%E9%9D%A2%E4%B8%8E%E5%B7%A5%E5%85%B7-0B1F33?style=for-the-badge&labelColor=2F81F7" alt="desktop" />
+</div>
 
 | | 项目 | 说明 |
-| --- | --- | --- |
+| :-: | --- | --- |
 | 🪟 | [**freehand-windows**](https://github.com/xiaozouwyx/freehand-windows) | Microsoft FreeHand 的 Windows 原生构建：Git Bash、ConPTY 终端、Win32 剪贴板、安装器与桌面应用 |
 | ⏰ | [**memo-reminder**](https://github.com/xiaozouwyx/memo-reminder) | 一句话自然语言添加的 Android 提醒 App，含 release APK 与浏览器预览 |
 | 🔥 | [**douyin-auto-reply**](https://github.com/xiaozouwyx/douyin-auto-reply) | 抖音续火花自动发图服务 |
 
-## 🔌 DeepSeek Harness 插件
+<div align="center">
+  <img src="https://img.shields.io/badge/🔌%20DeepSeek%20Harness%20%E6%8F%92%E4%BB%B6-0B1F33?style=for-the-badge&labelColor=2F81F7" alt="dsh" />
+</div>
 
 | 插件 | 作用 |
 | --- | --- |
@@ -39,19 +51,20 @@
 | [**dsh-session-auto-archive**](https://github.com/xiaozouwyx/dsh-session-auto-archive) | 自动归档长期未活动的会话 |
 | [**dsh-agent-team-default-on**](https://github.com/xiaozouwyx/dsh-agent-team-default-on) | 新会话默认开启 Agent 团队协作 |
 
----
+<br />
 
 <div align="center">
 
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white&style=flat-square)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white&style=flat-square)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black&style=flat-square)
-![Rust](https://img.shields.io/badge/Rust-000000?logo=rust&logoColor=white&style=flat-square)
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?logo=powershell&logoColor=white&style=flat-square)
+<img src="https://streak-stats.demolab.com?user=xiaozouwyx&theme=transparent&hide_border=true&card_width=560&ring=2F81F7&fire=2F81F7&currStreakLabel=2F81F7" alt="streak" />
 
 <br />
 
-<img height="150" src="https://github-readme-stats.vercel.app/api?username=xiaozouwyx&show_icons=true&hide_title=true&hide_border=true&theme=transparent&rank_icon=github" />
-<img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=xiaozouwyx&layout=compact&hide_border=true&theme=transparent&langs_count=6" />
+<img src="https://github-readme-stats.vercel.app/api?username=xiaozouwyx&show_icons=true&hide_title=true&hide_border=true&theme=transparent&rank_icon=github&icon_color=2F81F7&ring=2F81F7" height="160" alt="stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=xiaozouwyx&layout=compact&hide_border=true&theme=transparent&langs_count=6&title_color=2F81F7" height="160" alt="top langs" />
+
+<br />
+<br />
+
+<sub>把 AI agent 做得更小、更快、更贴近真实工作流</sub>
 
 </div>
