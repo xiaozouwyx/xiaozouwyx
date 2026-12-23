@@ -1,6 +1,6 @@
 <div align="center">
 
-# 王宇轩 · xiaozouwyx
+# xiaozou · xiaozouwyx
 
 **把 AI agent 做得更小、更快、更贴近真实工作流**
 
